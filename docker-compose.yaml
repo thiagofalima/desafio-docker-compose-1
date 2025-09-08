@@ -1,0 +1,9 @@
+services:
+
+  web:
+    image: httpd:latest
+    container_name: web-app
+    ports:
+    -  '80:80'
+    volumes:
+    - ./website:/usr/local/apache2/htdocs
